@@ -40,8 +40,8 @@ It does not knowingly collect data from anyone, including children.
 ## Changes
 
 Changes to this policy are published in this file.
-Its full history is public at https://github.com/fomopos/pocket-paper/commits/main/PRIVACY.md.
+Its full history is public at https://github.com/pratyushharsh/pocket-paper/commits/main/PRIVACY.md.
 
 ## Contact
 
-Questions: open an issue at https://github.com/fomopos/pocket-paper/issues.
+Questions: open an issue at https://github.com/pratyushharsh/pocket-paper/issues.

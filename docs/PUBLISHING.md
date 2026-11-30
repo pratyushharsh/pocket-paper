@@ -35,7 +35,7 @@ App ID on every platform: `com.simlina.pocketpaper`.
    Without this file a release build is signed with the debug key and Play will reject it.
 
 3. In [Play Console](https://play.google.com/console) create the app, accept Play App Signing, and complete:
-   - **Privacy policy URL**: `https://github.com/fomopos/pocket-paper/blob/main/PRIVACY.md` (the repo must be public).
+   - **Privacy policy URL**: `https://github.com/pratyushharsh/pocket-paper/blob/main/PRIVACY.md` (the repo must be public).
    - **Data safety**: no data collected, no data shared.
    - **Ads**: no ads.
    - **Content rating** questionnaire: utility app, nothing sensitive.
@@ -130,7 +130,7 @@ For the Mac App Store, create a macOS app record with the same bundle ID and run
 > - Fully offline: no account, no ads, no tracking, nothing leaves your device
 >
 > Pocket Paper is free and open source.
-> Source code: https://github.com/fomopos/pocket-paper
+> Source code: https://github.com/pratyushharsh/pocket-paper
 >
 > The app must be open and on the same Wi-Fi network as your POS to receive print jobs.
 > Pocket Paper is an independent project and is not affiliated with any printer manufacturer.
