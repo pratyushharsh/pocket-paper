@@ -92,7 +92,7 @@ All of them take `[host] [port]` and use only the Python standard library.
 
 ## Build from source
 
-You need a recent stable [Flutter](https://docs.flutter.dev/get-started/install) (Dart 3.11 or newer).
+You need [Flutter](https://docs.flutter.dev/get-started/install) 3.47 (the version CI is pinned to; Dart 3.11 or newer).
 
 ```bash
 git clone https://github.com/fomopos/pocket-paper.git
